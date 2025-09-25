@@ -35,16 +35,3 @@
 2. Run the `CF Tester: Run Codeforces Problem` command via the command palette or use the shortcut `Ctrl+Alt+P`.
 3. Provide the Codeforces problem link when prompted.
 4. View the results, including debug information, in the integrated webview.
-
-## 🤝 Contributing
-
-We welcome contributions to make CF Tester even better! If you have ideas for features, improvements, or bug fixes, head over to our [GitHub repository](#) to open issues or submit pull requests.
-
-## 💬 Support
-
-For any questions, issues, or feedback, feel free to reach out via [email] or visit our [GitHub repository](#). We'd love to hear from you!
-
----
-
-**Made with ❤️ by Shahnawaz**  
-Stay connected with me on [Instagram](https://www.instagram.com/theshahnawaaz/) for the latest updates and more!
